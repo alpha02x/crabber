@@ -47,6 +47,11 @@
   ::file-selector-button {
     border-color: var(--color-gray-200, currentColor);
   }
+
+  /* preflight resets margin on *, which kills the UA popover centering (margin: auto) */
+  [popover] {
+    margin: auto;
+  }
 }
 
 @layer base {
