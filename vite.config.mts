@@ -1,12 +1,12 @@
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react-swc";
-import viteTsconfigPaths from "vite-tsconfig-paths";
 import tailwindcss from "@tailwindcss/vite";
 
 export default defineConfig({
 	// depending on your application, base can also be "/"
 	base: "/crabber",
-	plugins: [react(), viteTsconfigPaths(), tailwindcss()],
+	resolve: { tsconfigPaths: true },
+	plugins: [react(), tailwindcss()],
 	build: { outDir: "build" },
 	server: {
 		open: true,
